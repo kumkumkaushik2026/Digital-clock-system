@@ -1,0 +1,17 @@
+body {
+    background-color: black;
+    color: rgb(126, 152, 126);
+    font-family: Arial;
+    text-align: center;
+}
+
+.clock {
+    margin-top: 200px;
+    font-size: 60px;
+    border: 2px solid rgb(126, 152, 126);
+    border-radius: 5px;
+    width:800px;
+    position: relative;
+    left:200px;
+    bottom:100px;
+}
